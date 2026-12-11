@@ -7,7 +7,7 @@ Aplikasi mini (produk fiktif) untuk siswa SMA dan mahasiswa: jawab 8 pertanyaan,
 ## Tangkapan layar
 | Landing page | Kuis | Hasil |
 |---|---|---|
-| ![Landing](screenshots/landing.png) | ![Kuis](screenshots/kuis.png) | ![Hasil](screenshots/hasil.png) |
+| ![Landing](screenshots/landing.png) | ![Kuis](screenshots/kuis.png) | ![Hasil Pada Tampilan HP](screenshots/hasil.png) |
 
 ## Fitur
 - Landing page dan kuis dalam satu file `index.html` (HTML, CSS, JavaScript murni)
